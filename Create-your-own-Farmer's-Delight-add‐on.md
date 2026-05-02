@@ -49,7 +49,7 @@ Your mod needs to be linked to Farmer's Delight and Delight Lib to work and use 
 2. Find the `dependencies` block and add these two lines. Replace the X and Y placeholders with the version numbers you want to use:
 ```groovy
 dependencies {
-    implementation "curse.maven:farmers-delight-398521:8007613"
+    implementation "curse.maven:farmers-delight-XXXXXXX:YYYYYYY"
     implementation "curse.maven:delight-lib-XXXXXXX:YYYYYYY"
 }
 ````
