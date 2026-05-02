@@ -1,22 +1,19 @@
-
 ## Quick Links
 
-* [1. Setting Up Your Tools](#1-setting-up-your-tools)
-* [2. Preparing the Workspace](#2-preparing-the-workspace)
-* [3. Configuring Dependencies](#3-configuring-dependencies)
-* [4. Writing the Main Class](#4-writing-the-main-class)
-* [5. Creating Knives](#5-creating-knives)
-* [6. Creating Food](#6-creating-food)
-* [7. Creating Cabinets](#7-creating-cabinets)
-* [8. Creating Placeable Food Items](#8-creating-placeable-food-items)
-* [9. Creating Crops](#9-creating-crops)
-* [10. Adding Recipes](#10-adding-recipes)
-* [11. Creating Crates and Bags](#11-creating-crates-and-bags)
-* [12. Generating Files](#12-generating-files)
-* [13. Adding Custom Textures](#13-adding-custom-textures)
-* [14. Adding Custom Translations](#14-adding-custom-translations)
-
-***
+- [1. Setting Up Your Tools](#1-setting-up-your-tools)
+- [2. Preparing the Workspace](#2-preparing-the-workspace)
+- [3. Configuring Dependencies](#3-configuring-dependencies)
+- [4. Writing the Main Class](#4-writing-the-main-class)
+- [5. Creating Knives](#5-creating-knives)
+- [6. Creating Food](#6-creating-food)
+- [7. Creating Cabinets](#7-creating-cabinets)
+- [8. Creating Placeable Food Items](#8-creating-placeable-food-items)
+- [9. Creating Crops](#9-creating-crops)
+- [10. Adding Recipes](#10-adding-recipes)
+- [11. Creating Crates and Bags](#11-creating-crates-and-bags)
+- [12. Generating Files](#12-generating-files)
+- [13. Adding Custom Textures](#13-adding-custom-textures)
+- [14. Adding Custom Translations](#14-adding-custom-translations)
 
 ## Create your own Farmer's Delight add-on
 
