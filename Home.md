@@ -12,7 +12,7 @@ This mod is a utility library for Farmer's Delight add-on developers that makes 
 
 * [Getting Started](https://github.com/axperty/delightlib/wiki/Getting-Started) - Learn how to implement Delight Lib in your mods.
 * [Create your own Farmer's Delight add-on](https://github.com/axperty/delightlib/wiki/Create-your-own-Farmer's-Delight-add%E2%80%90on) - How to make an add-on from scratch for beginners.
-* [Help](https://github.com/axperty/moredelight/wiki/Help) - Have any questions or need help?
+* [Help](https://github.com/axperty/delightlib/wiki/Help) - Have any questions or need help?
 
 ***
 
