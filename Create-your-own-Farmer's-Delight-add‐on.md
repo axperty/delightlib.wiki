@@ -50,7 +50,7 @@ Your mod needs to be linked to Farmer's Delight and Delight Lib to work and use 
 ```groovy
 dependencies {
     implementation "curse.maven:farmers-delight-398521:8007613"
-    implementation "curse.maven:delight-api-XXXXXXX:YYYYYYY"
+    implementation "curse.maven:delight-lib-XXXXXXX:YYYYYYY"
 }
 ````
 3. Open the file named `neoforge.mods.toml` located inside the `src/main/resources/META-INF` folder. Add these blocks to tell the game your mod requires these other mods to run. Replace `yourmodid` with your own mod ID:
