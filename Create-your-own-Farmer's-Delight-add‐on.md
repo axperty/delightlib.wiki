@@ -20,14 +20,14 @@
 If you're a beginner, it's recommended to follow this guide step by step.
 After creating any custom items, blocks, or crops, don't forget to generate files as shown in the [12. Generating Files](#12-generating-files) section, otherwise they won't be displayed correctly in-game.
 
-**1. Setting Up Your Tools**
+## 1. Setting Up Your Tools
 
 You need specific programs to write and build Minecraft mods. You need to download an IDE [Integrated Development Environment](https://en.wikipedia.org/wiki/Integrated_development_environment) to customize your Minecraft mod. The recommended program is [IntelliJ IDEA](https://www.jetbrains.com/idea/) by JetBrains. It is free and includes an optional Ultimate subscription plan with extra features:
 
 * [Download and install IntelliJ IDEA](https://www.jetbrains.com/idea/download/) from their official website for your operating system.
 * If you need help installing, click on the `Installation instructions` link on the right side of the website.
 
-**2. Preparing the Workspace**
+## 2. Preparing the Workspace
 
 Creating a Minecraft mod requires a mod template to start. We will use the NeoForge loader template for this guide.
 
@@ -41,7 +41,7 @@ Creating a Minecraft mod requires a mod template to start. We will use the NeoFo
 8. Click `Open` and select the folder where you extracted the mod template files.
 9. The program will start downloading the required Minecraft files. This takes a few minutes. A progress bar will appear at the bottom of the screen.
 
-**3. Configuring Dependencies**
+## 3. Configuring Dependencies
 
 Your mod needs to be linked to Farmer's Delight and Delight Lib to work and use their features.
 
@@ -66,7 +66,7 @@ dependencies {
     versionRange="*"
 ```
 
-**4. Writing the Main Class**
+## 4. Writing the Main Class
 
 1. Go to the `src/main/java` folder in IntelliJ IDEA.
 2. Open the main class file. It should have your mod's name on it. For this example we will use `MyMod` for the name.
@@ -89,7 +89,7 @@ The `@Mod` tag tells the game this is a mod. The `DelightAddon.create` line sets
 
 Now that you set up your main class, you are ready to add custom items or blocks. In the next steps choose any item you want to add. You do not have to add all of them. These are examples.
 
-**5. Creating Knives**
+## 5. Creating Knives
 
 To add a basic copper knife:
 ```java
@@ -107,7 +107,7 @@ addon.knife("netherite_knife", Tiers.NETHERITE)
 
 Using `.fireResistant()` makes the item immune to fire or lava. This creates a custom knife with your own attack damage and attack speed values.
 
-**6. Creating Food**
+## 6. Creating Food
 
 To add a simple food item like a fried egg:
 ```java
@@ -127,7 +127,7 @@ addon.food("beef_stew")
 
 This creates a beef stew with a 12 nutrition value and 0.8 saturation value. The `.bowlFood()` property tells the game to return a bowl item after consumption. The `.withNourishment(FoodDuration.MEDIUM)` gives the nourishment effect from Farmer's Delight with a medium duration. You can use `BRIEF`, `SHORT`, and `LONG`. These values can be customized or removed.
 
-**7. Creating Cabinets**
+## 7. Creating Cabinets
 
 Cabinet blocks require more information. Storage blocks need a crafting recipe defined in the code.
 
@@ -142,7 +142,7 @@ addon.cabinet("spruce_cabinet")
 
 The code `b.grid("SSS", "T T", "SSS")` tells the game the position of the needed items in the crafting table. The rows are in order. The code `.define('S', "minecraft:spruce_slab")` and `.define('T', "minecraft:spruce_trapdoor")` defines what items must be used to craft it. This creates a custom cabinet made from wooden blocks.
 
-**8. Creating Placeable Food Items**
+## 8. Creating Placeable Food Items
 
 To add a placeable pie:
 ```java
@@ -152,7 +152,7 @@ addon.placeableFood("cherry_pie").asPie("cherry_pie_slice").build();
 
 First register the slice item you get when cutting the pie with a knife. Then create the pie itself. Reference `"cherry_pie_slice"` in `.asPie("cherry_pie_slice")` to let the game know what slice item to give. This creates a cherry pie you can place and cut with your knife.
 
-**9. Creating Crops**
+## 9. Creating Crops
 
 To add a crop like corn:
 ```java
@@ -171,7 +171,7 @@ addon.crop("onion").asFood(1, 0.1f).seedIsItem().build();
 
 Using `.asFood(x, x)` tells the game the crop is consumable. It sets its nutrition and saturation values. This creates an item, seeds, and the crop you see when you grow it with one line of code.
 
-**10. Adding Recipes**
+## 10. Adding Recipes
 
 You can add recipes for the cooking pot or the regular crafting table.
 
@@ -213,7 +213,7 @@ addon.shapelessRecipe("example_item")
 
 A shapeless recipe does not require items to be placed in a specific order in the crafting table. The `.addIngredient("minecraft:apple")` and `.addTagIngredient("forge:seeds")` lines define the required items. The `.result("mymod:apple_with_seeds", 2)` line defines the output item and the amount you get.
 
-**11. Creating Crates and Bags**
+## 11. Creating Crates and Bags
 
 To create a crate block:
 ```java
@@ -231,7 +231,7 @@ addon.bag("rice_bag")
 
 The code `b.grid("###", "###", "###")` tells the game the position of the items in the crafting table. The code `.define('#', "mymod:block_name")` defines the item used to craft it. This creates a crate or bag. Crates can be broken with an axe. Bags can be broken by hand.
 
-**12. Generating Files**
+## 12. Generating Files
 
 Minecraft needs files to understand blocks and items. Delight Lib creates most of them automatically. You must do this every time you add a new item or block.
 
@@ -241,7 +241,7 @@ Minecraft needs files to understand blocks and items. Delight Lib creates most o
 
 You will see a `BUILD SUCCESSFUL in Xs` message in the console. This means all files were created.
 
-**13. Adding Custom Textures**
+## 13. Adding Custom Textures
 
 1. You need to draw the images for your items or blocks. Create the following folder structure in `src/main/resources/` and place your PNG image files there. Replace `mymod` with your mod name:
 ```plaintext
@@ -258,7 +258,7 @@ assets/mymod/textures/block/
 2. Launch the game using the play button in IntelliJ IDEA or inside the terminal by typing `gradle runClient` or `./gradle runClient`.
 3. Once you create a world, your custom items will appear in the creative inventory tab.
 
-**14. Adding Custom Translations**
+## 14. Adding Custom Translations
 
 English translations are added automatically when you generate files for your items and blocks. You cannot have two `en_us.json` files in your add-on. The game will not launch.
 
