@@ -45,7 +45,7 @@ dependencies {
 }
 ```
 
-Declare the required dependencies in the mods.toml file:
+Declare the required dependencies in your `neoforge.mods.toml` or `mods.toml` file:
 
 ```toml
 [[dependencies.yourmodid]]
