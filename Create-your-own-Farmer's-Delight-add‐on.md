@@ -103,15 +103,25 @@ dependencies {
 }
 ````
 
-8. Open your metadata file, this file is located in your project's folder and it has a different name depending what loader you're using:
+8. Find the `repositories` block inside your `build.gradle` file.
+9. Add `cursemaven` as a repository like this:
+```groovy
+repositories {  
+    maven {  
+        url "https://cursemaven.com"  
+    }  
+}
+```
 
-Forge: `mods.toml` (located in `src/main/resources/META-INF`)
-NeoForge: `neoforge.mods.toml` (located in `src/main/templates/META-INF`)
-Fabric: `fabric.mod.json` (located in `src/main/resources`)
+10. Open your metadata file, this file is located in your project's folder and it has a different name depending what loader you're using:
+
+- Forge: `mods.toml` (located in `src/main/resources/META-INF`)
+- NeoForge: `neoforge.mods.toml` (located in `src/main/templates/META-INF`)
+- Fabric: `fabric.mod.json` (located in `src/main/resources`)
 
 9. Add these code lines for your loader:
 
-Forge/NeoForge:
+- Forge/NeoForge:
 ```toml
 [[dependencies.${mod_id}]]
 modId="farmersdelight"
@@ -128,7 +138,7 @@ ordering="NONE"
 side="BOTH"
 ```
 
-Fabric:
+- Fabric:
 ```json
 "depends": {
     // ...rest of the dependencies go here.
@@ -142,7 +152,7 @@ Fabric:
 2. Open the main class file. It should have your mod's name on it or a generic name.
 3. Write the following code and replace the `mymod` and `MyMod` values for your mod's name. You will have to replace your existing code in your main class:
 
-Forge:
+- Forge:
 ```java
 package com.example.examplemod; // Replace this line with your mod's name.
 
@@ -165,7 +175,7 @@ public class MyMod {
 }
 ```
 
-NeoForge:
+- NeoForge:
 ```java
 package com.example.examplemod; // Replace this line with your mod's name.
 
@@ -190,7 +200,7 @@ public class MyMod {
 }
 ```
 
-Fabric:
+- Fabric:
 ```java
 package com.example.examplemod; // Replace this line with your mod's name.
 
@@ -365,9 +375,10 @@ The code `b.grid("###", "###", "###")` tells the game the position of the items 
 Minecraft needs files to understand blocks and items. Delight Lib creates most of them automatically. You must do this every time you add a new item or block.
 
 1. Open the Terminal tab at the bottom of IntelliJ IDEA. Type this command depending what loader you're using:
-	1. Forge: `gradle runData`
-	2. NeoForge: `gradle runData`
-	3. Fabric: `gradle runDatagen`
+   
+- Forge: `gradle runData`
+- NeoForge: `gradle runData`
+- Fabric: `gradle runDatagen`
 
 2. The code will generate your item models, translations, loot tables, and tags inside the `src/generated/resources` folder. This takes a few minutes. Do not add custom texture files here. They will be deleted automatically every time you generate data.
 3. You will see a `BUILD SUCCESSFUL in Xs` message in the console. This means all files were created without any issues.
