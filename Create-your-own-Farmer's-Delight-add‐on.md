@@ -403,7 +403,7 @@ Minecraft needs files to understand blocks and items. Delight Lib creates most o
   - `[custom_name]_crate_top.png`
   - `[custom_name]_crate_bottom.png`
 
--  Bags:
+- Bags:
   - `[custom_name]_bag_side.png`
   - `[custom_name]_bag_top.png`
   - `[custom_name]_bag_bottom.png`
