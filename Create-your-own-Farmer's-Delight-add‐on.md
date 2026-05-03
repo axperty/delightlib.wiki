@@ -42,7 +42,7 @@ You can use Delight Lib templates which contain everything you need to start mak
 6. Open IntelliJ IDEA.
 7. Click `Open` and select the folder where you extracted the mod template files.
 8. The program will start downloading the required Minecraft files. This takes a few minutes. A progress bar will appear at the bottom of the screen.
-9. Remember to follow step [13. Generating Files](#12-generating-files) every time you add or modify a custom item or block.
+9. Remember to follow step [13. Generating Files](#13-generating-files) every time you add or modify a custom item or block.
 10. Skip to step [6. Creating Knives](#6-creating-knives) to continue creating your add-on.
 
 ## 3. Use Loader Templates
