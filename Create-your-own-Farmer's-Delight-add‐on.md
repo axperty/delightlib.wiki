@@ -47,7 +47,7 @@ You can use Delight Lib templates which contain everything you need to start mak
 
 ## 3. Use Loader Templates
 
-Creating a Minecraft mod requires a mod template to start. We will use the NeoForge loader template for this guide.
+Creating a Minecraft mod requires a mod template to start. Choose your preferred loader:
 
 ### NeoForge Loader
 
@@ -382,7 +382,7 @@ Minecraft needs files to understand blocks and items. Delight Lib creates most o
 
 2. The code will generate your item models, translations, loot tables, and tags inside the `src/generated/resources` folder. This takes a few minutes. Do not add custom texture files here. They will be deleted automatically every time you generate data.
 3. You will see a `BUILD SUCCESSFUL in Xs` message in the console. This means all files were created without any issues.
-4. If you see a `BUILD FAILED` message in the console, you will be able to see what caused the issue. But sometimes these issues are hard solve if you're a beginner, if you couldn't fix the exact issue, don't worry, ask me for help on my [Discord server](https://discord.gg/z2E7Q78v8X), I'll be happy to help.
+4. If you see a `BUILD FAILED` message in the console, you will be able to see what caused the issue. But sometimes these issues are hard solve if you're a beginner, if you couldn't fix the exact issue, don't worry, ask me for help on my [Discord server](https://discord.gg/z2E7Q78v8X), I'll be happy to assist.
 
 ## 14. Adding Custom Textures
 
@@ -425,16 +425,15 @@ If you want to publish your add-on on major Minecraft modding platforms such as 
 2. Open the Terminal tab at the bottom of IntelliJ IDEA.
 3. Type this command: `gradle build`
 4.  You will see a `BUILD SUCCESSFUL in Xs` message in the console. This means your add-on file was created without any issues.
-5. If you see a `BUILD FAILED` message in the console, you will be able to see what caused the issue. But sometimes these issues are hard solve if you're a beginner, if you couldn't fix the exact issue, don't worry, ask me for help on my [Discord server](https://discord.gg/z2E7Q78v8X), I'll be happy to help.
+5. If you see a `BUILD FAILED` message in the console, you will be able to see what caused the issue. But sometimes these issues are hard solve if you're a beginner, if you couldn't fix the exact issue, don't worry, ask me for help on my [Discord server](https://discord.gg/z2E7Q78v8X), I'll be happy to assist.
 6. You can find the compiled `.jar` file in `build/libs`.
 7. The file you see there is ready to publish.
 8. Make sure your add-on works correctly before uploading it. You can test your mod locally by typing this command in the Terminal tab: `gradle runClient` or by creating an instance in your preferred Minecraft launcher, it's highly recommended to use the CurseForge App or Modrinth App for this:
 - [Download and install CurseForge App](https://www.curseforge.com/download/app) from their official website.
 - [Download and install Modrinth App](https://modrinth.com/app) from their official website.
-9. If you need help on this process, ask me for help on my [Discord server](https://discord.gg/z2E7Q78v8X), I'll be happy to help.
-10. When uploading your mod's file to a Minecraft modding platform, make sure to add Farmer's Delight/Farmer's Delight Refabricated and Delight Lib as a required dependency.
+9. When uploading your mod's file to a Minecraft modding platform, make sure to add Farmer's Delight/Farmer's Delight Refabricated and Delight Lib as a required dependency.
 
-*Modrinth App might have issues if you're using a Linux-based distribution, if it's unstable, please try [Prism Launcher](https://prismlauncher.org/download).*
+Modrinth App might have issues if you're using a Linux-based distribution, if it's unstable, please try [Prism Launcher](https://prismlauncher.org/download).
 
 ## 17. Things to Consider
 
