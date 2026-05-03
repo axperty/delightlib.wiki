@@ -21,7 +21,7 @@
 ## Create your own Farmer's Delight add-on
 
 If you're a beginner, it's recommended to follow this guide step by step.
-After creating any custom items, blocks, or crops, don't forget to generate files as shown in the [12. Generating Files](#12-generating-files) section, otherwise they won't be displayed correctly in-game.
+After creating any custom items, blocks, or crops, don't forget to generate files as shown in the [13. Generating Files](#13-generating-files) section, otherwise they won't be displayed correctly in-game.
 
 ## 1. Setting Up Your Tools
 
