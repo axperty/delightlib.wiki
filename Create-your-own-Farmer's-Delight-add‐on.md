@@ -47,7 +47,7 @@ You can use Delight Lib templates which contain everything you need to start mak
 
 ## 3. Use Loader Templates
 
-Creating a Minecraft mod requires a mod template to start. Choose your preferred loader:
+Creating a Minecraft mod requires a mod template to start. Choose your preferred loader below:
 
 ### NeoForge Loader
 
@@ -386,20 +386,51 @@ Minecraft needs files to understand blocks and items. Delight Lib creates most o
 
 ## 14. Adding Custom Textures
 
-1. You need to draw the images for your items or blocks. Create the following folder structure in `src/main/resources/` and place your PNG image files there. Replace `mymod` with your mod name:
-```plaintext
-assets/mymod/textures/item/
-    emerald_knife.png
-    garlic_bread.png
+1. Create the following folder structure inside `src/main/resources/` so you can place your texture image files there:
+   
+`assets`
+	`mymod`
+		`textures`
+			`block`
+				`Your block textures go here...`
+			`item`
+				`Your item textures go here...`
 
-assets/mymod/textures/block/
-    oak_cabinet_front.png
-    oak_cabinet_front_open.png
-    oak_cabinet_side.png
-    oak_cabinet_top.png
-```
-2. Launch the game using the play button in IntelliJ IDEA or inside the terminal by typing `gradle runClient` or `./gradle runClient`.
-3. Once you create a world, your custom items will appear in the creative inventory tab.
+2. When you create a custom crate, bag, or cabinet, Delight Lib will look for textures that contain these prefixes inside your `textures/block` folder, this applies to each one of the blocks that you add:
+
+- Crates:
+  - `[custom_name]_crate_side.png`
+  - `[custom_name]_crate_top.png`
+  - `[custom_name]_crate_bottom.png`
+
+-  Bags:
+  - `[custom_name]_bag_side.png`
+  - `[custom_name]_bag_top.png`
+  - `[custom_name]_bag_bottom.png`
+
+- Cabinets:
+  - `[custom_name]_cabinet_front.png`
+  - `[custom_name]_cabinet_front_open.png`
+  - `[custom_name]_cabinet_side.png`
+  - `[custom_name]_cabinet_top.png`
+
+- Crops:
+  - `[custom_name]crop_stage0.png`
+  - `[custom_name]crop_stage1.png`
+  - `[custom_name]crop_stage2.png`
+  - `[custom_name]crop_stage3.png`
+  - `[custom_name]crop_stage4.png`
+  - `[custom_name]crop_stage5.png`
+  - `[custom_name]crop_stage6.png`
+  - `[custom_name]crop_stage7.png`
+
+3. For items like a knife and any custom food items, Delight Lib will look for textures that contain that item name:
+
+- Items:
+  - `[custom_name].png`
+
+1. Launch the game using the play button in IntelliJ IDEA or inside the terminal by typing `gradle runClient`.
+2. Once you create a world, your custom items or blocks will appear in the creative inventory tab.
 
 ## 15. Adding Custom Translations
 
@@ -410,6 +441,7 @@ English translations are added automatically when you generate files for your it
 3. The complete folder path must look like this: `src/main/resources/assets/mymod/lang/xx_xx.json`.
 4. Open the language file you created.
 5. If you registered an item as `garlic_bread` and a block as `garlic_crate`, you must translate them like this:
+
 ```json
 {
 	"item.mymod.garlic_bread": "Pan de ajo",
