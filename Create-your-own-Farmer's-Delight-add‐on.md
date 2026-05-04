@@ -220,6 +220,7 @@ public class MyMod implements ModInitializer {
                 .withCreativeTab("My Mod", () -> new ItemStack(Items.BREAD));
                 
         // The rest of your code will go here when you add custom items or blocks.
+        addon.build();
     }
 }
 ```
