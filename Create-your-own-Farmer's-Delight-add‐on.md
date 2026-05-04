@@ -388,52 +388,56 @@ Minecraft needs files to understand blocks and items. Delight Lib creates most o
 
 1. Create the following folder structure inside `src/main/resources/` so you can place your texture image files there:
    
-`assets`
-	`mymod`
-		`textures`
-			`block`
-				`Your block textures go here...`
-			`item`
-				`Your item textures go here...`
+<img width="200" alt="texture_folder_structure" src="https://github.com/user-attachments/assets/a650745e-c91a-4acf-bc8a-53ac62cd31ac" />
 
 2. When you create a custom crate, bag, or cabinet, Delight Lib will look for textures that contain these prefixes inside your `textures/block` folder, this applies to each one of the blocks that you add:
 
 - Crates:
-  - `[custom_name]_crate_side.png`
-  - `[custom_name]_crate_top.png`
-  - `[custom_name]_crate_bottom.png`
+  - `textures/block/[custom_name]_crate_side.png`
+  - `textures/block/[custom_name]_crate_top.png`
+  - `textures/block/[custom_name]_crate_bottom.png`
 
 - Bags:
-  - `[custom_name]_bag_side.png`
-  - `[custom_name]_bag_top.png`
-  - `[custom_name]_bag_bottom.png`
+  - `textures/block/[custom_name]_bag_side.png`
+  - `textures/block/[custom_name]_bag_top.png`
+  - `textures/block/[custom_name]_bag_bottom.png`
 
 - Cabinets:
-  - `[custom_name]_cabinet_front.png`
-  - `[custom_name]_cabinet_front_open.png`
-  - `[custom_name]_cabinet_side.png`
-  - `[custom_name]_cabinet_top.png`
+  - `textures/block/[custom_name]_cabinet_front.png`
+  - `textures/block/[custom_name]_cabinet_front_open.png`
+  - `textures/block/[custom_name]_cabinet_side.png`
+  - `textures/block/[custom_name]_cabinet_top.png`
 
 - Crops:
-  - `[custom_name]crop_stage0.png`
-  - `[custom_name]crop_stage1.png`
-  - `[custom_name]crop_stage2.png`
-  - `[custom_name]crop_stage3.png`
-  - `[custom_name]crop_stage4.png`
-  - `[custom_name]crop_stage5.png`
-  - `[custom_name]crop_stage6.png`
-  - `[custom_name]crop_stage7.png`
+  - `textures/block/[custom_name]crop_stage0.png`
+  - `textures/block/[custom_name]crop_stage1.png`
+  - `textures/block/[custom_name]crop_stage2.png`
+  - `textures/block/[custom_name]crop_stage3.png`
+  - `textures/block/[custom_name]crop_stage4.png`
+  - `textures/block/[custom_name]crop_stage5.png`
+  - `textures/block/[custom_name]crop_stage6.png`
+  - `textures/block/[custom_name]crop_stage7.png`
 
 - Placeable Foods:
-  - **IMPORTANT:** There are currently issues when running data generation for placeable foods, this is because all placeable foods have different model shapes, such as cakes, pies, or feasts, a fix is on the way already!
+  -  These are technically blocks, because placeable foods can have different textures and shapes, this means you need to create them using [Blockbench](https://web.blockbench.net/). [Watch these series of tutorials](https://www.youtube.com/watch?v=dsax5p4brN8&list=PLvULVkjBtg2SezfUA8kHcPUGpxIS26uJR) if you want to learn how to use it. If you don't want to add placeable food items now, you can skip this explanation and add standard food items instead.
+  - Once you have your own food model, place the all the texture files you used inside this folder:
 
-3. For items like a knife and any custom food items, Delight Lib will look for textures that contain that item name:
+   - `textures/block/[custom_name]_side.png`
+   - `textures/block/[custom_name]_top.png`
+
+  - Now you have to export your model files in [Blockbench](https://web.blockbench.net/) by going to `File` > `Export` > `Export Block/Item Model` and save the `.json` file inside this folder structure:
+
+<img width="200" alt="models_folder_structure" src="https://github.com/user-attachments/assets/ce630d85-69cc-4f2e-a563-421e7a8431d8" />
+
+  - You also need a item texture for your placeable food model, so it shows correctly in your inventory, once you created the texture, save it inside `textures/item`.
+  
+3. When you create items like a knife or a standard food item, Delight Lib will look for textures files that have the same name of your custom item:
 
 - Items:
-  - `[custom_name].png`
+  - `textures/item/[custom_name].png`
 
-1. Launch the game using the play button in IntelliJ IDEA or inside the terminal by typing `gradle runClient`.
-2. Once you create a world, your custom items or blocks will appear in the creative inventory tab.
+3. If you want to see if everything works, launch the game using the play button in IntelliJ IDEA or inside the terminal by typing `gradle runClient`.
+4. Once you create a world, your custom items or blocks will appear in the creative inventory tab. If for some reason, your items have a black and purple texture, this means Minecraft wasn't able to find the texture, check if the image files are in their correct location or if their file name doesn't have a typo.
 
 ## 15. Adding Custom Translations
 
