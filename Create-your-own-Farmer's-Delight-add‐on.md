@@ -75,13 +75,6 @@ Creating a Minecraft mod requires a mod template to start. Choose your preferred
 
 ### Fabric Loader
 
-1. Go to the [Fabric Template Mod Generator](https://fabricmc.net/develop/template/) website.
-2. On this page, customize your `Mod Name` and `Package Name`.
-3. Your `mod ID` will be set automatically or you can use a custom one, remember it.
-4. Change the `Minecraft Version` dropdown to `1.20.1`.
-5. In the `Advanced Options` section, make sure to select `Mojang Mappings`.
-6. Click on the blue `Download Template (.ZIP)` button.
-
 
 ## 4. Configuring Dependencies
 
