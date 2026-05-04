@@ -424,6 +424,9 @@ Minecraft needs files to understand blocks and items. Delight Lib creates most o
   - `[custom_name]crop_stage6.png`
   - `[custom_name]crop_stage7.png`
 
+- Placeable Foods:
+  - **IMPORTANT:** There are currently issues when running data generation for placeable foods, this is because all placeable foods have different model shapes, such as cakes, pies, or feasts, a fix is on the way already!
+
 3. For items like a knife and any custom food items, Delight Lib will look for textures that contain that item name:
 
 - Items:
