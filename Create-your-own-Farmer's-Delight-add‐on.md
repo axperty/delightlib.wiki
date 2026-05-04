@@ -69,9 +69,6 @@ Creating a Minecraft mod requires a mod template to start. Choose your preferred
 4. Open IntelliJ IDEA.
 5. Click `Open` and select the folder where you extracted the mod template files.
 6. The program will start downloading the required Minecraft files. This takes a few minutes. A progress bar will appear at the bottom of the screen.
-7. Open IntelliJ IDEA.
-8. Click `Open` and select the folder where you extracted the mod template files.
-9. The program will start downloading the required Minecraft files. This takes a few minutes. A progress bar will appear at the bottom of the screen.
 
 ### Fabric Loader
 
