@@ -1,51 +1,76 @@
 ## Quick Links
 
-- [1. Setting Up Your Tools](#1-setting-up-your-tools)
-- [2. Use Delight Lib Templates (Recommended)](#2-use-delight-lib-templates-(recommended))
-- [3. Preparing the Workspace](#3-preparing-the-workspace)
-- [4. Configuring Dependencies](#4-configuring-dependencies)
-- [5. Writing the Main Class](#5-writing-the-main-class)
-- [6. Creating Knives](#6-creating-knives)
-- [7. Creating Food](#7-creating-food)
-- [8. Creating Cabinets](#8-creating-cabinets)
-- [9. Creating Placeable Food Items](#9-creating-placeable-food-items)
-- [10. Creating Crops](#10-creating-crops)
-- [11. Adding Recipes](#11-adding-recipes)
-- [12. Creating Crates and Bags](#12-creating-crates-and-bags)
-- [13. Generating Files](#13-generating-files)
-- [14. Adding Custom Textures](#14-adding-custom-textures)
-- [15. Adding Custom Translations](#15-adding-custom-translations)
-- [16. Building Your Add-on](#16-building-your-add-on)
-- [17. Things to Consider](#17-things-to-consider)
+### Getting Started
 
-## Create your own Farmer's Delight add-on
+[Setting Up Your Tools](#1-setting-up-your-tools)
 
-If you're a beginner, it's recommended to follow this guide step by step.
-After creating any custom items, blocks, or crops, don't forget to generate files as shown in the [13. Generating Files](#13-generating-files) section, otherwise they won't be displayed correctly in-game.
+[Use Delight Lib Templates (Recommended)](#use-delight-lib-templates-recommended)
 
-## 1. Setting Up Your Tools
+### Build Everything Yourself
 
-You need specific programs to write and build Minecraft mods. You need to download an IDE [Integrated Development Environment](https://en.wikipedia.org/wiki/Integrated_development_environment) to customize your Minecraft mod. The recommended program is [IntelliJ IDEA](https://www.jetbrains.com/idea/) by JetBrains. It is free and includes an optional Ultimate subscription plan with extra features:
+[1. Use Loader Templates](#1-use-loader-templates)
+
+[2. Configuring Dependencies](#2-configuring-dependencies)
+
+[3. Writing the Main Class](#3-writing-the-main-class)
+
+### Customizing and Adding Things
+
+[1. Creating Knives](#1-creating-knives)
+
+[2. Creating Food](#2-creating-food)
+
+[3. Creating Crops](#3-creating-crops)
+
+[4. Creating Cabinets](#4-creating-cabinets)
+
+[5. Creating Crates and Bags](#5-creating-crates-and-bags)
+
+### Finalizing Your Add-on
+
+[1. Generating Files](#8-generating-files)
+
+[2. Adding Custom Textures](#9-adding-custom-textures)
+
+[3. Adding Custom Translations](#10-adding-custom-translations)
+
+[4. Run Your Add-on](#11-run-your-add-on)
+
+[5. Building Your Add-on](#12-building-your-add-on)
+
+[6. Things to Consider](#13-things-to-consider)
+
+# Getting Started
+
+## Setting Up Your Tools
+
+You need a specific program to write and build add-ons for Farmer's Delight. You need to download an IDE [Integrated Development Environment](https://en.wikipedia.org/wiki/Integrated_development_environment) to customize your add-on. The recommended program is [IntelliJ IDEA](https://www.jetbrains.com/idea/) by JetBrains. It's free and includes an optional Ultimate subscription plan with extra features:
 
 * [Download and install IntelliJ IDEA](https://www.jetbrains.com/idea/download/) from their official website for your operating system.
 * If you need help installing, click on the `Installation instructions` link on the right side of the website.
 
-## 2. Use Delight Lib Templates (Recommended)
+## Use Delight Lib Templates (Recommended)
 
 You can use Delight Lib templates which contain everything you need to start making your Farmer's Delight add-on in a few minutes instead of creating it manually, these templates include pre-registered items and blocks which you can customize later:
 
 1. [Download Delight Lib Templates](https://github.com/axperty/delightlib-templates) from the GitHub repository.
-2. Select a version and loader on the select box, they must look something like `X.X.X/X.X-loader`.
+2. Select a Minecraft version and mod loader on the select box, they must look something like `1.2.3/4.56-loader`.
 3. Click on the green `Code` button.
 4. Click on `Download ZIP`, this will download the whole template for the version and loader you selected before.
 5. Extract the downloaded `.zip` file into a new empty folder on your computer.
 6. Open IntelliJ IDEA.
 7. Click `Open` and select the folder where you extracted the mod template files.
 8. The program will start downloading the required Minecraft files. This takes a few minutes. A progress bar will appear at the bottom of the screen.
-9. Remember to follow step [13. Generating Files](#13-generating-files) every time you add or modify a custom item or block.
-10. Skip to step [6. Creating Knives](#6-creating-knives) to continue creating your add-on.
+9. Remember to follow step [Generating Files](#1-generating-files) every time you add or modify a custom item or block.
+10. Skip to section [Customizing and Adding Things to Your Add-on](#customizing-and-adding-things-to-your-add-on) to continue creating your add-on.
 
-## 3. Use Loader Templates
+Search through every project file to personalize your add-on:
+- Replace `examplemod` with your desired add-on name.
+- Replace `example` and `Example` with your author or organization information.
+
+# Build Everything Yourself (More Difficult)
+
+## 1. Use Loader Templates
 
 Creating a Minecraft mod requires a mod template to start. Choose your preferred loader below:
 
@@ -79,7 +104,7 @@ Creating a Minecraft mod requires a mod template to start. Choose your preferred
 5. In the `Advanced Options` section, make sure to select `Mojang Mappings`.
 6. Click on the blue `Download Template (.ZIP)` button.
 
-## 4. Configuring Dependencies
+## 2. Configuring Dependencies
 
 Your mod needs to be linked to Farmer's Delight and Delight Lib to work and use their features.
 
@@ -142,7 +167,7 @@ side="BOTH"
     "delightlib": "*"
   }
 ```
-## 5. Writing the Main Class
+## 3. Writing the Main Class
 
 1. Go to the `src/main/java` folder in IntelliJ IDEA.
 2. Open the main class file. It should have your mod's name on it or a generic name.
@@ -225,149 +250,151 @@ public class MyMod implements ModInitializer {
 5. Do not use spaces when replacing `DelightAddon.create("mymod", bus)` for your mod's name! All names must be in lowercase.
 6. Now that you set up your main class, you are ready to add custom items or blocks. In the next steps choose any item you want to add. You do not have to add all of them. These are examples.
 
-## 6. Creating Knives
+# Customizing and Adding Things to Your Add-on
 
-To add a basic copper knife:
+All the examples shown below can be customized as you like, properties can be removed in some cases but it's recommended you use all of them. Comments were added to the code to explain what every single thing does, you're free to remove them in your project.
+
+## 1. Creating Knives
+
+To add a basic knife:
 ```java
-addon.knife("copper_knife", Tiers.STONE).build();
+addon.knife("example_knife", Tiers.STONE).build(); // Creates a knife of stone tier
 ```
 
 To add an advanced knife with custom stats:
 ```java
-addon.knife("netherite_knife", Tiers.NETHERITE)
-    .attackDamage(1.0f)
-    .attackSpeed(-1.8f)
-    .fireResistant()
-    .build();
+addon.knife("example_knife", Tiers.DIAMOND) // Creates a knife of diamond tier
+  .attackDamage(1.5f) // Adds extra damage to the base knife damage
+  .attackSpeed(-1.8f) // Sets how fast the weapon swings, negative numbers mean it's slower than an empty hand
+  .fireResistant() // Prevents the item from burning up when dropped into lava or fire
+  .build(); // Registers the item
 ```
 
-Using `.fireResistant()` makes the item immune to fire or lava. This creates a custom knife with your own attack damage and attack speed values.
+## 2. Creating Food
 
-## 7. Creating Food
-
-To add a simple food item like a fried egg:
+To add a simple food item like a stew:
 ```java
-addon.food("fried_egg").nutrition(4).saturation(0.4f).fast().build();
+addon.food("example_stew") // Creates a stew
+  .nutrition(4) // Determines how many hunger points it restores
+  .saturation(0.4f) // Sets the hidden value that keeps a player full longer
+  .bowlFood() // Returns a bowl after eating
+  .build(); // Registers the item
 ```
 
-This creates a fried egg with a 4 nutrition value and 0.4 saturation value. It can be consumed fast. These values can be customized or removed.
-
-To add a soup that returns an empty bowl when eaten:
+To add a cooking pot recipe for the stew:
 ```java
-addon.food("beef_stew")
-    .nutrition(12).saturation(0.8f)
-    .bowlFood()
-    .withNourishment(FoodDuration.MEDIUM)
-    .build();
+addon.cookingRecipe("example_stew") // Creates a new recipe for the cooking pot
+  .addIngredient("minecraft:cooked_beef") // Adds a required ingredient
+  .addIngredient("minecraft:carrot") // Adds a second required ingredient
+  .addIngredient("minecraft:potato") // Adds a third required ingredient
+
+  // You're able to add up to six total ingredients for your recipe
+
+  .result("examplemod:example_stew") // Sets the final item you receive when cooking finishes
+  .container("minecraft:bowl") // Requires a specific container to hold the cooked item
+  .experience(1.0f) // Amount of XP received after cooking
+  .cookingTime(200) // Sets the cook duration in ticks, 200 ticks equals 10 seconds
+  .recipeBookTab("meals") // Places this recipe into the meals category in the recipe book
+  .build(); // Registers the recipe
 ```
 
-This creates a beef stew with a 12 nutrition value and 0.8 saturation value. The `.bowlFood()` property tells the game to return a bowl item after consumption. The `.withNourishment(FoodDuration.MEDIUM)` gives the nourishment effect from Farmer's Delight with a medium duration. You can use `BRIEF`, `SHORT`, and `LONG`. These values can be customized or removed.
-
-## 8. Creating Cabinets
-
-Cabinet blocks require more information. Storage blocks need a crafting recipe defined in the code.
-
-To add a custom spruce cabinet:
+To add a feast food item:
 ```java
-addon.cabinet("spruce_cabinet")
-    .recipe(b -> b.grid("SSS", "T T", "SSS")
-                  .define('S', "minecraft:spruce_slab")
-                  .define('T', "minecraft:spruce_trapdoor"))
-    .build();
+addon.placeableFood("example_feast") // Creates a food item you can place
+  .feast("example_feast_serving") // Makes the feast drop servings when right-clicked
+  .feastOutput("minecraft:bone") // Sets the item dropped when the feast has no more servings, leave it empty to disable.
+  .build(); // Registers the block
 ```
 
-The code `b.grid("SSS", "T T", "SSS")` tells the game the position of the needed items in the crafting table. The rows are in order. The code `.define('S', "minecraft:spruce_slab")` and `.define('T', "minecraft:spruce_trapdoor")` defines what items must be used to craft it. This creates a custom cabinet made from wooden blocks.
-
-## 9. Creating Placeable Food Items
-
-To add a placeable pie:
+To add a serving item:
 ```java
-addon.food("cherry_pie_slice").nutrition(3).saturation(0.3f).fast().build();
-addon.placeableFood("cherry_pie").asPie("cherry_pie_slice").build();
+addon.food("example_feast_serving") // Creates a food item
+  .nutrition(6) // Determines how many hunger points it restores
+  .saturation(0.6f) // Sets the hidden value that keeps a player full longer
+  .bowlFood() // Returns a bowl after eating
+  .build(); // Registers the item
 ```
 
-First register the slice item you get when cutting the pie with a knife. Then create the pie itself. Reference `"cherry_pie_slice"` in `.asPie("cherry_pie_slice")` to let the game know what slice item to give. This creates a cherry pie you can place and cut with your knife.
+To add a pie item:
+```java
+addon.placeableFood("example_pie") // Creates a food item you can place
+  .pie("example_pie_slice") // Makes the pie drop slices when right-clicked with a knife
+  .build(); // Registers the block
+```
 
-## 10. Creating Crops
+To add a slice item:
+```java
+addon.food("example_pie_slice") // Creates a food item
+  .nutrition(6) // Determines how many hunger points it restores
+  .saturation(0.6f) // Sets the hidden value that keeps a player full longer
+  .build(); // Registers the item
+```
+
+To add a juice item:
+```java
+addon.food("example_juice")
+  .nutrition(2) // Determines how many hunger points it restores
+  .saturation(0.2f) // Sets the hidden value that keeps a player full longer
+  .drinkable() // Sets a drinking animation and returns a glass bottle as leftover
+  .alwaysEdible() // Allows to consume this even if the hunger bar is full
+  .build(); // Registers the item
+```
+## 3. Creating Crops
 
 To add a crop like corn:
 ```java
-addon.crop("corn").build();
+addon.crop("example_crop") // Creates a new crop, crop seeds, and the crop when planted
+  .build(); // Registers the crop
 ```
 
 To add an edible crop:
 ```java
-addon.crop("tomato").asFood(2, 0.3f).build();
+addon.crop("example_crop") // Creates a new crop, crop seeds, and the crop when planted
+  .asFood(2, 0.3f) // Makes the raw crop edible, first number is nutrition and second is saturation
+  .build(); // Registers the crop
 ```
 
 To add a crop where the item is the seed like onions:
 ```java
-addon.crop("onion").asFood(1, 0.1f).seedIsItem().build();
+addon.crop("example_crop") // Creates a new crop, crop seeds, and the crop when planted
+  .asFood(1, 0.1f) // Makes the raw crop edible, first number is nutrition and second is saturation
+  .seedIsItem() // Lets players plant the harvested crop directly instead of using seeds
+  .build();
 ```
+## 4. Creating Cabinets
 
-Using `.asFood(x, x)` tells the game the crop is consumable. It sets its nutrition and saturation values. This creates an item, seeds, and the crop you see when you grow it with one line of code.
-
-## 11. Adding Recipes
-
-You can add recipes for the cooking pot or the regular crafting table.
-
-To add a cooking pot recipe for the beef stew:
+To add a custom cabinet:
 ```java
-addon.cookingRecipe("beef_stew")
-    .addIngredient("minecraft:cooked_beef")
-    .addIngredient("minecraft:carrot")
-    .addIngredient("minecraft:potato")
-    .result("mymod:beef_stew")
-    .experience(1.0f)
-    .cookingTime(200)
-    .recipeBookTab("meals")
-    .build();
+addon.cabinet("example_cabinet") // Creates a cabinet
+  .soundType(SoundType.WOOD) // Plays wood sound when broken
+  .burnTime(300) // Allows the cabinet be used as fuel, 300 ticks equals 15 seconds
+  .recipe(b -> b.grid("O  ", "T T", "OOO") // Defines the exact crafting shape in the crafting table
+  .define('O', "minecraft:spruce_log") // Tells the game what item the letter O represents
+  .define('T', "minecraft:spruce_trapdoor")) // Tells the game what item the letter T represents
+  .build(); // Registers the cabinet
 ```
 
-The cooking pot can hold up to 6 item slots of different ingredients. This creates a beef stew using cooked beef, carrot, and potato. It gives experience and has a cooking time of 200 ticks. Using `.recipeBookTab("meals")` adds the recipe to the recipe book on the cooking pot screen.
-
-To add a crafting table shaped recipe:
-```java
-addon.shapedRecipe("example_block")
-	.grid("SSS", "SWS", "SSS")
-	.define('S', "minecraft:stone")
-	.define('W', "minecraft:water_bucket")
-	.result("mymod:example_block")
-	.build();
-```
-
-The code `grid("SSS", "SWS", "SSS")` tells the game the position of the needed items in the crafting table. The rows are in order. The code `.define('S', "minecraft:stone")` and `.define('W', "minecraft:water_bucket")` defines what materials must be used.
-
-To add a crafting table shapeless recipe:
-```java
-addon.shapelessRecipe("example_item")
-    .addIngredient("minecraft:apple")
-    .addTagIngredient("forge:seeds")
-    .result("mymod:apple_with_seeds", 2)
-    .build();
-```
-
-A shapeless recipe does not require items to be placed in a specific order in the crafting table. The `.addIngredient("minecraft:apple")` and `.addTagIngredient("forge:seeds")` lines define the required items. The `.result("mymod:apple_with_seeds", 2)` line defines the output item and the amount you get.
-
-## 12. Creating Crates and Bags
+## 5. Creating Crates and Bags
 
 To create a crate block:
 ```java
-addon.crate("tomato_crate")
-    .recipe(b -> b.grid("###", "###", "###").define('#', "mymod:tomato"))
-    .build();
+addon.crate("example_crate") // Creates a crate
+    .recipe(b -> b.grid("CCC", "CCC", "CCC") // Defines the exact crafting shape in the crafting table
+    .define('C', "examplemod:example_item")) // Tells the game what item the letter C represents
+    .build(); // Registers the crate
 ```
 
 To create a bag block:
 ```java
-addon.bag("rice_bag")
-    .recipe(b -> b.grid("###", "###", "###").define('#', "mymod:rice"))
-    .build();
+addon.bag("example_bag") // Creates a bag
+    .recipe(b -> b.grid("BBB", "BBB", "BBB") // Defines the exact crafting shape in the crafting table
+    .define('B', "examplemod:example_item")) // Tells the game what item the letter B represents
+    .build(); // Registers the bag
 ```
 
-The code `b.grid("###", "###", "###")` tells the game the position of the items in the crafting table. The code `.define('#', "mymod:block_name")` defines the item used to craft it. This creates a crate or bag. Crates can be broken with an axe. Bags can be broken by hand.
+# Finalizing Your Add-on
 
-## 13. Generating Files
+## 1. Generating Files
 
 Minecraft needs files to understand blocks and items. Delight Lib creates most of them automatically. You must do this every time you add a new item or block.
 
@@ -375,68 +402,71 @@ Minecraft needs files to understand blocks and items. Delight Lib creates most o
    
 - Forge: `gradle runData`
 - NeoForge: `gradle runData`
-- Fabric: `gradle runDatagen`
+- Fabric: `gradle runDatagen` *Doesn't work? The Fabric loader needs a bit more set up for data generation, [check here](https://wiki.fabricmc.net/tutorial:datagen_setup)](https://wiki.fabricmc.net/tutorial:datagen_setup).*
 
 2. The code will generate your item models, translations, loot tables, and tags inside the `src/generated/resources` folder. This takes a few minutes. Do not add custom texture files here. They will be deleted automatically every time you generate data.
 3. You will see a `BUILD SUCCESSFUL in Xs` message in the console. This means all files were created without any issues.
-4. If you see a `BUILD FAILED` message in the console, you will be able to see what caused the issue. But sometimes these issues are hard solve if you're a beginner, if you couldn't fix the exact issue, don't worry, ask me for help on my [Discord server](https://discord.gg/z2E7Q78v8X), I'll be happy to assist.
 
-## 14. Adding Custom Textures
+### Need help?
 
-1. Create the following folder structure inside `src/main/resources/` so you can place your texture image files there:
+If you see a `BUILD FAILED` message in the console, you will be able to see what caused the issue. But sometimes these issues are hard solve if you're a beginner, if you couldn't fix the exact issue, don't worry, ask me for help on my [Discord server](https://discord.gg/z2E7Q78v8X), I'll be happy to assist.
+
+## 2. Adding Custom Textures
+
+1. Create the following folder structure inside `src/main/resources/assets/examplemod/textures` and then create two folders, `block` and `item`:
    
 <img width="200" alt="texture_folder_structure" src="https://github.com/user-attachments/assets/a650745e-c91a-4acf-bc8a-53ac62cd31ac" />
 
-2. When you create a custom crate, bag, or cabinet, Delight Lib will look for textures that contain these prefixes inside your `textures/block` folder, this applies to each one of the blocks that you add:
+2. When you create a custom crate, bag, or cabinet, Delight Lib will look for textures that contain these prefixes inside your `assets/examplemod/textures/block` folder, this applies to each one of the blocks that you add:
 
-- Crates:
-  - `textures/block/[custom_name]_crate_side.png`
-  - `textures/block/[custom_name]_crate_top.png`
-  - `textures/block/[custom_name]_crate_bottom.png`
+- Knives need a texture with their own custom name on it:
+  - `assets/examplemod/textures/item/example_knife.png
 
-- Bags:
-  - `textures/block/[custom_name]_bag_side.png`
-  - `textures/block/[custom_name]_bag_top.png`
-  - `textures/block/[custom_name]_bag_bottom.png`
+- Food items need a texture with their own custom name on it:
+  - `assets/examplemod/textures/item/example_stew.png`
 
-- Cabinets:
-  - `textures/block/[custom_name]_cabinet_front.png`
-  - `textures/block/[custom_name]_cabinet_front_open.png`
-  - `textures/block/[custom_name]_cabinet_side.png`
-  - `textures/block/[custom_name]_cabinet_top.png`
+- Crops need  a texture for every stage of growth, `_stage1`, `_stage2`, `_stage3`, and so on:
+  - `assets/examplemod/textures/block/[custom_name]_crop_stage0.png`
+  - `assets/examplemod/textures/block/[custom_name]_crop_stage1.png`
+  - `assets/examplemod/textures/block/[custom_name]_crop_stage2.png`
+  - `assets/examplemod/textures/block/[custom_name]_crop_stage3.png`
+  - `assets/examplemod/textures/block/[custom_name]_crop_stage4.png`
+  - `assets/examplemod/textures/block/[custom_name]_crop_stage5.png`
+  - `assets/examplemod/textures/block/[custom_name]_crop_stage6.png`
+  - `assets/examplemod/textures/block/[custom_name]_crop_stage7.png`
 
-- Crops:
-  - `textures/block/[custom_name]crop_stage0.png`
-  - `textures/block/[custom_name]crop_stage1.png`
-  - `textures/block/[custom_name]crop_stage2.png`
-  - `textures/block/[custom_name]crop_stage3.png`
-  - `textures/block/[custom_name]crop_stage4.png`
-  - `textures/block/[custom_name]crop_stage5.png`
-  - `textures/block/[custom_name]crop_stage6.png`
-  - `textures/block/[custom_name]crop_stage7.png`
+- Cabinets need a `_cabinet_front`, `_cabinet_front_open`, and `_cabinet_side`, and `_cabinet_top` texture:
+  - `assets/examplemod/textures/block/[custom_name]_cabinet_front.png`
+  - `assets/examplemod/textures/block/[custom_name]_cabinet_front_open.png`
+  - `assets/examplemod/textures/block/[custom_name]_cabinet_side.png`
+  - `assets/examplemod/textures/block/[custom_name]_cabinet_top.png`
 
-- Placeable Foods:
-  -  These are technically blocks, because placeable foods can have different textures and shapes, this means you need to create them using [Blockbench](https://web.blockbench.net/). [Watch these series of tutorials](https://www.youtube.com/watch?v=dsax5p4brN8&list=PLvULVkjBtg2SezfUA8kHcPUGpxIS26uJR) if you want to learn how to use it. If you don't want to add placeable food items now, you can skip this explanation and add standard food items instead.
-  - Once you have your own food model, place the all the texture files you used inside this folder:
+- Crates need a `_side`, `_top`, and `_bottom` texture:
+  - `assets/examplemod/textures/block/[custom_name]_crate_side.png`
+  - `assets/examplemod/textures/block/[custom_name]_crate_top.png`
+  - `assets/examplemod/textures/block/[custom_name]_crate_bottom.png`
 
-   - `textures/block/[custom_name]_side.png`
-   - `textures/block/[custom_name]_top.png`
+- Bags need a `_side`, `_top`, and `_bottom` texture:
+  - `assets/examplemod/textures/block/[custom_name]_bag_side.png`
+  - `assets/examplemod/textures/block/[custom_name]_bag_top.png`
+  - `assets/examplemod/textures/block/[custom_name]_bag_bottom.png`
+
+- Placeable Food Items:
+  -  These are technically blocks, because placeable foods can have different textures, shapes, and sizes this means you need to create them manually using [Blockbench](https://web.blockbench.net/). [Watch these series of tutorials](https://www.youtube.com/watch?v=dsax5p4brN8&list=PLvULVkjBtg2SezfUA8kHcPUGpxIS26uJR) if you want to learn how to use it. If you don't want to add placeable food items now, you can skip this explanation and add standard food items instead.
+  - Once you have your own food model, place the all the texture files you used inside this folder. For example:
+
+   - `assets/examplemod/textures/block/[custom_name]_bowl.png`
+   - `assets/examplemod/textures/block/[custom_name]_food_texture.png`
 
   - Now you have to export your model files in [Blockbench](https://web.blockbench.net/) by going to `File` > `Export` > `Export Block/Item Model` and save the `.json` file inside this folder structure:
 
 <img width="200" alt="models_folder_structure" src="https://github.com/user-attachments/assets/ce630d85-69cc-4f2e-a563-421e7a8431d8" />
 
-  - You also need a item texture for your placeable food model, so it shows correctly in your inventory, once you created the texture, save it inside `textures/item`.
-  
-3. When you create items like a knife or a standard food item, Delight Lib will look for textures files that have the same name of your custom item:
+  - You also need a item texture for your placeable food model, so it shows correctly in your inventory, once you created the texture, save it inside `assets/examplemod/textures/item`.
 
-- Items:
-  - `textures/item/[custom_name].png`
+3. If for some reason, your items have a black and purple texture, this means Minecraft wasn't able to find the texture, check if the image files are in their correct location or if their file name doesn't have a typo.
 
-3. If you want to see if everything works, launch the game using the play button in IntelliJ IDEA or inside the terminal by typing `gradle runClient`.
-4. Once you create a world, your custom items or blocks will appear in the creative inventory tab. If for some reason, your items have a black and purple texture, this means Minecraft wasn't able to find the texture, check if the image files are in their correct location or if their file name doesn't have a typo.
-
-## 15. Adding Custom Translations
+## 3. Adding Custom Translations
 
 English translations are added automatically when you generate files for your items and blocks. You cannot have two `en_us.json` files in your add-on. The game will not launch.
 
@@ -453,7 +483,25 @@ English translations are added automatically when you generate files for your it
 }
 ```
 
-## 16. Building Your Add-on
+## 4. Run Your Add-on
+
+You can run the Minecraft client to test and see all the features you've added to your add-on by following these steps:
+
+1. Open the Terminal tab at the bottom of IntelliJ IDEA.
+2. Type this command: `gradle runClient
+3. The Minecraft client will open.
+4. Create a new world in singleplayer.
+5. Open the inventory tab in creative mode.
+6. Click the arrow on the right side.
+7. You will see two tabs, the one with the stove icon is Farmer's Delight and the other one is your add-on.
+8. Click on your add-on.
+9. All items and blocks you created will be displayed.
+10. Test all of your items and blocks carefully, it's recommended to test them in survival mode.
+
+### Need help?
+If you see a `BUILD FAILED` message in the console, you will be able to see what caused the issue. But sometimes these issues are hard solve if you're a beginner, if you couldn't fix the exact issue, don't worry, ask me for help on my [Discord server](https://discord.gg/z2E7Q78v8X), I'll be happy to assist.
+
+## 5. Building Your Add-on
 
 If you want to publish your add-on on major Minecraft modding platforms such as CurseForge and Modrinth, you will need a `.jar` file that lets other users download your add-on.
 
@@ -461,19 +509,21 @@ If you want to publish your add-on on major Minecraft modding platforms such as 
 2. Open the Terminal tab at the bottom of IntelliJ IDEA.
 3. Type this command: `gradle build`
 4.  You will see a `BUILD SUCCESSFUL in Xs` message in the console. This means your add-on file was created without any issues.
-5. If you see a `BUILD FAILED` message in the console, you will be able to see what caused the issue. But sometimes these issues are hard solve if you're a beginner, if you couldn't fix the exact issue, don't worry, ask me for help on my [Discord server](https://discord.gg/z2E7Q78v8X), I'll be happy to assist.
-6. You can find the compiled `.jar` file in `build/libs`.
-7. The file you see there is ready to publish.
-8. Make sure your add-on works correctly before uploading it. You can test your mod locally by typing this command in the Terminal tab: `gradle runClient` or by creating an instance in your preferred Minecraft launcher, it's highly recommended to use the CurseForge App or Modrinth App for this:
+5. You can find the compiled `.jar` file in `build/libs`.
+6. The file you see there is ready to publish.
+7. Make sure your add-on works correctly before uploading it. You can test your mod locally by typing this command in the Terminal tab: `gradle runClient` or by creating an instance in your preferred Minecraft launcher, it's highly recommended to use the CurseForge App or Modrinth App for this:
 - [Download and install CurseForge App](https://www.curseforge.com/download/app) from their official website.
 - [Download and install Modrinth App](https://modrinth.com/app) from their official website.
-9. When uploading your mod's file to a Minecraft modding platform, make sure to add Farmer's Delight/Farmer's Delight Refabricated and Delight Lib as a required dependency.
+8. When uploading your mod's file to a Minecraft modding platform, make sure to add Farmer's Delight/Farmer's Delight Refabricated and Delight Lib as a required dependency.
 
 Modrinth App might have issues if you're using a Linux-based distribution, if it's unstable, please try [Prism Launcher](https://prismlauncher.org/download).
 
-## 17. Things to Consider
+### Need help?
+If you see a `BUILD FAILED` message in the console, you will be able to see what caused the issue. But sometimes these issues are hard solve if you're a beginner, if you couldn't fix the exact issue, don't worry, ask me for help on my [Discord server](https://discord.gg/z2E7Q78v8X), I'll be happy to assist.
 
-1. Make sure that your add-on **contains the [Farmer's Delight](https://github.com/vectorwing/FarmersDelight/blob/1.21/LICENSE) and [Delight Lib](https://github.com/axperty/delightlib/blob/1.3.1/1.21-neoforge/LICENSE) licenses in your project before publishing to avoid copyright issues or project removal**. Licenses are already included in [Delight Lib Templates](https://github.com/axperty/delightlib-template/blob/2.4.1/1.20-fabric/LICENSE).
-2. **It's not guaranteed that you will get approval when uploading your project**. Platforms like [CurseForge](https://www.curseforge.com/) and [Modrinth](https://www.modrinth.com) carefully review every new submission. They will check your project to ensure it follows their specific rules before making it available for players to download. Check the [mod authors terms in CurseForge](https://legal.overwolf.com/docs/curseforge/mod-authors-terms/) and [content rules on Modrinth](https://modrinth.com/legal/rules) before publishing.
-3. **Delight Lib is not associated in any way with Farmer's Delight, Mojang, or Microsoft**. The developer of Delight Lib provides this software strictly as a tool. They do not monitor or control your actions. **You are the only person accountable for any consequences that result from running the program. If your use of the code causes problems or violates platform rules, you bear the sole blame. The creator built this project with good intentions.** The clear expectation is that you will apply the software ethically and legally. Using the tool to cause harm or disrupt other services directly violates the core purpose of the project. For more information, please check the [Delight Lib license](https://github.com/axperty/delightlib/blob/1.3.1/1.21-neoforge/LICENSE).
+## 6. Things to Consider
+
+1. Make sure that your add-on contains the [Farmer's Delight](https://github.com/vectorwing/FarmersDelight/blob/1.21/LICENSE) and [Delight Lib](https://github.com/axperty/delightlib/blob/1.3.1/1.21-neoforge/LICENSE) licenses in your project before publishing to avoid copyright issues or project removal. Licenses are already included in [Delight Lib Templates](https://github.com/axperty/delightlib-template/blob/2.4.1/1.20-fabric/LICENSE).
+2. It's not guaranteed that you will get approval when uploading your project. Platforms like [CurseForge](https://www.curseforge.com/) and [Modrinth](https://www.modrinth.com) carefully review every new submission. They will check your project to ensure it follows their specific rules before making it available for players to download. Check the [mod authors terms in CurseForge](https://legal.overwolf.com/docs/curseforge/mod-authors-terms/) and [content rules on Modrinth](https://modrinth.com/legal/rules) before publishing.
+3. Delight Lib or any of my projects are not associated in any way with Farmer's Delight, Mojang, or Microsoft. The developer of Delight Lib provides this software strictly as a tool. They do not monitor or control your actions. You are the only person accountable for any consequences that result from running the program. If your use of the code causes problems or violates platform rules, you bear the sole blame. The creator built this project with good intentions. The clear expectation is that you will apply the software ethically and legally. Using the tool to cause harm or disrupt other services directly violates the core purpose of the project. For more information, please check the [Delight Lib license](https://github.com/axperty/delightlib/blob/1.3.1/1.21-neoforge/LICENSE).
 4. If you need help or have questions about Delight Lib, contact me on my [Discord server](https://discord.gg/z2E7Q78v8X).
