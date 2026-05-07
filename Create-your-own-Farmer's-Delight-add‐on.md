@@ -4,9 +4,11 @@
 
 [Setting Up Your Tools](#1-setting-up-your-tools)
 
-[Use Delight Lib Templates (Recommended)](#use-delight-lib-templates-recommended)
+### Use Delight Lib Templates (Recommended)
 
-### Build Everything Yourself
+[1. Downloading the Template](#1-downloading-the-template)
+
+### Build Everything Yourself (More Difficult)
 
 [1. Use Loader Templates](#1-use-loader-templates)
 
@@ -49,7 +51,9 @@ You need a specific program to write and build add-ons for Farmer's Delight. You
 * [Download and install IntelliJ IDEA](https://www.jetbrains.com/idea/download/) from their official website for your operating system.
 * If you need help installing, click on the `Installation instructions` link on the right side of the website.
 
-## Use Delight Lib Templates (Recommended)
+# Use Delight Lib Templates (Recommended)
+
+## 1. Downloading the Template
 
 You can use Delight Lib templates which contain everything you need to start making your Farmer's Delight add-on in a few minutes instead of creating it manually, these templates include pre-registered items and blocks which you can customize later:
 
