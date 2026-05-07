@@ -53,7 +53,7 @@ You need a specific program to write and build add-ons for Farmer's Delight. You
 
 You can use Delight Lib templates which contain everything you need to start making your Farmer's Delight add-on in a few minutes instead of creating it manually, these templates include pre-registered items and blocks which you can customize later:
 
-1. [Download Delight Lib Templates](https://github.com/axperty/delightlib-templates) from the GitHub repository.
+1. [Download Delight Lib Templates](https://github.com/axperty/delightlib-template) from the GitHub repository.
 2. Select a Minecraft version and mod loader on the select box, they must look something like `1.2.3/4.56-loader`.
 3. Click on the green `Code` button.
 4. Click on `Download ZIP`, this will download the whole template for the version and loader you selected before.
