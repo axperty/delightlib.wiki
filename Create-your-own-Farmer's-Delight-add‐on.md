@@ -421,6 +421,11 @@ addon.shapelessRecipe("example_item") // Creates a shapeless recipe
   .build(); // Registers the recipe
 ```
 
+You can add tag items or blocks using `.defineTag()` or `.addTagIngredient()`, make sure to check tags depending on what mod loader you're using:
+- [Forge Tags](https://docs.minecraftforge.net/en/1.21.x/resources/server/tagslist/)
+- [NeoForge Tags](https://nekoyue.github.io/ForgeJavaDocs-NG/javadoc/1.20.6-neoforge/net/neoforged/neoforge/common/Tags.Items.html)
+- [Fabric Tags](https://github.com/FabricMC/fabric-api/tree/HEAD/fabric-convention-tags-v2/src/generated/resources/data/c/tags)
+
 # Finalizing Your Add-on
 
 ## 1. Generating Files
