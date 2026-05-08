@@ -28,6 +28,8 @@
 
 [5. Creating Crates and Bags](#5-creating-crates-and-bags)
 
+[6. Creating Crafting Table Recipes](#6-creating-crafting-table-recipes)
+
 ### Finalizing Your Add-on
 
 [1. Generating Files](#8-generating-files)
@@ -394,6 +396,29 @@ addon.bag("example_bag") // Creates a bag
     .recipe(b -> b.grid("BBB", "BBB", "BBB") // Defines the exact crafting shape in the crafting table
     .define('B', "examplemod:example_item")) // Tells the game what item the letter B represents
     .build(); // Registers the bag
+```
+
+## 6. Creating Crafting Table Recipes
+
+To add a crafting table shaped recipe:
+```java
+addon.shapedRecipe("example_block")
+  .grid("SSS", "SWS", "CCC")
+  .define('S', "minecraft:stone")
+  .define('W', "minecraft:water_bucket")
+  .defineTag('C', "forge:vegetables/carrot")
+  .result("examplemod:example_food")
+  .build();
+```
+
+To add a crafting table shapeless recipe:
+```java
+addon.shapelessRecipe("example_item")
+  .addIngredient("minecraft:apple")
+  .addIngredient("minecraft:wheat")
+  .addTagIngredient("forge:seeds")
+  .result("examplemod:example_food", 2)
+  .build();
 ```
 
 # Finalizing Your Add-on
