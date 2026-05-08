@@ -402,23 +402,23 @@ addon.bag("example_bag") // Creates a bag
 
 To add a crafting table shaped recipe:
 ```java
-addon.shapedRecipe("example_block")
-  .grid("SSS", "SWS", "CCC")
-  .define('S', "minecraft:stone")
-  .define('W', "minecraft:water_bucket")
-  .defineTag('C', "forge:vegetables/carrot")
-  .result("examplemod:example_food")
-  .build();
+addon.shapedRecipe("example_block") // Creates a shaped recipe
+  .grid("SSS", "SWS", "CCC") // Defines the exact crafting shape in the crafting table
+  .define('S', "minecraft:stone") // Tells the game what item the letter S represents
+  .define('W', "minecraft:water_bucket") // Tells the game what item the letter W represents
+  .defineTag('C', "forge:vegetables/carrot") // Tells the game what tag item the letter C represents
+  .result("examplemod:example_food", 2) // Sets the final item you receive and the amount
+  .build(); // Registers the recipe
 ```
 
 To add a crafting table shapeless recipe:
 ```java
-addon.shapelessRecipe("example_item")
-  .addIngredient("minecraft:apple")
-  .addIngredient("minecraft:wheat")
-  .addTagIngredient("forge:seeds")
-  .result("examplemod:example_food", 2)
-  .build();
+addon.shapelessRecipe("example_item") // Creates a shapeless recipe
+  .addIngredient("minecraft:apple") // Adds a required ingredient
+  .addIngredient("minecraft:wheat") // Adds a second required ingredient
+  .addTagIngredient("forge:seeds") // Adds a third required tag ingredient
+  .result("examplemod:example_food", 2) // Sets the final item you receive and the amount
+  .build(); // Registers the recipe
 ```
 
 # Finalizing Your Add-on
