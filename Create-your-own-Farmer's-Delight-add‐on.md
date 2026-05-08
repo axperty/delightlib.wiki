@@ -426,6 +426,10 @@ You can add tag items or blocks using `.defineTag()` or `.addTagIngredient()`, m
 - [NeoForge Tags](https://nekoyue.github.io/ForgeJavaDocs-NG/javadoc/1.20.6-neoforge/net/neoforged/neoforge/common/Tags.Items.html)
 - [Fabric Tags](https://github.com/FabricMC/fabric-api/tree/HEAD/fabric-convention-tags-v2/src/generated/resources/data/c/tags)
 
+### Need help?
+
+If you're getting errors when launching your game after creating recipes, can't find a tag, or you're just having a difficult time to understand how this works, don't worry, ask me for help on my [Discord server](https://discord.gg/z2E7Q78v8X), I'll be happy to assist.
+
 # Finalizing Your Add-on
 
 ## 1. Generating Files
