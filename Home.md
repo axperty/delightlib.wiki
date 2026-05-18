@@ -7,7 +7,8 @@
 This mod is a utility library for Farmer's Delight add-on developers that makes it a lot easier to create food items, knives, creates and bags, cabinets, and custom recipes with a few lines of code, letting Delight Lib to do all the hard work.
 
 ### Languages
-[English](https://github.com/axperty/delightlib/wiki) | [Chinese (Traditional)](https://minecraft.ytmango.uk/zh-tw/article/docs/delightlib/)
+- [English](https://github.com/axperty/delightlib/wiki)
+- [Chinese (Traditional)](https://minecraft.ytmango.uk/zh-tw/article/docs/delightlib/)
 
 ***
 
